@@ -1,6 +1,4 @@
 
-
-**`Building Smarter Robots & Robust Control Systems for Industrial application | Aerial & Ground Autonomous Robotics | Serial & Cartesian Robot Design | Altitude Control | Mechanism & Power Transmission R&D  | PCB Design & 3D Modelling | Coding`**
 ### Introduction
 Intelligent Robotics Researcher
 
