@@ -1,15 +1,21 @@
 
-### Introduction
-Intelligent Robotics Researcher
+# Intelligent Robotics Researcher
+- VLA
+- VLM
+- Embodied AI
+- Computer Vision
+- Deep Learning
+- Multimodal Models
 
-### Programming Languages 
+
+## Programming Languages 
 <img align="left" alt="C++" width="30px" style="padding-right:10px;" src="https://icon.icepanel.io/Technology/svg/C%2B%2B-%28CPlusPlus%29.svg" />
 <img align="left" alt="C" width="30px" style="padding-right:10px;" src="https://icon.icepanel.io/Technology/svg/C.svg" />
 <img align="left" alt="Python" width="30px" style="padding-right:10px;" src="https://icon.icepanel.io/Technology/svg/Python.svg" />
 
 <img align="left" alt="Bash" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" /><br>
 
-### Development Tools
+## Development Tools
 <img align="left" alt="Arduino" width="40px" style="padding-right:10px;" src="https://www.svgrepo.com/show/353423/arduino.svg"/>
 <img align="left" alt="Linux" width="40px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg"/>
 <img align="left" alt="ROS2" width="40px" style="padding-right:10px;" src="https://icon.icepanel.io/Technology/svg/Robot-Operating-System-%28ROS%29.svg"/>
