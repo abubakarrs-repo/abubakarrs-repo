@@ -1,5 +1,5 @@
 
-# Intelligent Robotics Researcher
+# Intelligent Robotics Research and Development
 - VLA
 - VLM
 - Embodied AI
