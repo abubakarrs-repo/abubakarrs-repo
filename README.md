@@ -17,10 +17,6 @@ Intelligent Robotics Researcher
 <img align="left" alt="ROS2" width="40px" style="padding-right:10px;" src="https://icon.icepanel.io/Technology/svg/Robot-Operating-System-%28ROS%29.svg"/>
 
 
-### My stats 
-<div align="center">
-<img alt="Maksym's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=abubakarrs-repo&show_icons=true&theme=transparent"/>
-<img alt="Top langs" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abubakarrs-repo&layout=compact&&langs_count=8"/>
-</div> 
+
 
 
